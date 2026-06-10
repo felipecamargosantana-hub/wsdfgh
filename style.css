@@ -1,0 +1,145 @@
+@import url('https://fonts.googleapis.com/css2?family=Bangers&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bangers&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Black+Ops+One&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* Fundamental para que todos fiquem do mesmo tamanho */
+}
+
+:root{
+   --fundo-cinema:  #00000027; 
+   --fundo-card: #4544a5fd; 
+   --laranja: #07082cf6; /* O azul padrão dos seus cards */
+   --brilho: #201eac; /* Cor do efeito hover (amarelo) */
+}
+
+body{
+    background-color: #0b0b0d;
+    color: aliceblue;
+}
+
+.menu{
+    position: sticky;
+    top: 0;
+    padding: 20px; 
+    background-color: var(--fundo-card);
+    text-align: center;
+    z-index: 100;
+    opacity: 0.8;
+}
+
+.link{
+    color: var(--laranja);
+    text-decoration: none;
+    font-family: 'bangers';
+    font-size: 1.8rem;
+    letter-spacing: 2px;
+    margin: 0 20px;
+    transition: .5s;
+}
+
+.link:hover{
+    color: var(--brilho);
+}
+
+.vitrine{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    max-width: 1200px;
+    padding: 40px 20px;
+    gap: 30px; /* Um pouco mais de espaço entre os cards */
+    margin: 0 auto;
+    background-color: var(--fundo-cinema);
+}
+
+/* Aplica a borda e o estilo idêntico do João Paulo e Daniel para TODOS os cards */
+.heroi {
+    border: 3px solid var(--laranja); /* Borda azul grossa e destacada */
+    padding: 25px; /* Espaçamento interno ideal */
+    border-radius: 12px;
+    font-family: 'roboto';
+    background-color: var(--fundo-card);
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    height: 520px; /* Altura fixa para alinhar todas as caixas perfeitamente */
+    justify-content: space-between;
+    transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Efeito ao passar o mouse em qualquer um dos cards */
+.heroi:hover{
+    transform: translateY(-15px);
+    border-color: var(--brilho);
+    box-shadow: 0 12px 25px 0 rgba(0, 119, 255, 0.4); 
+}
+
+.heroi:hover .foto{
+    border-color: var(--brilho);
+}
+
+.foto{
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border: 3px solid var(--laranja);
+    border-radius: 8px;
+    transition: border-color 0.3s ease;
+}
+
+.titulo{
+    font-family: 'bangers', cursive;
+    letter-spacing: 1px;
+    font-size: 1.8rem;
+    color: var(--laranja);
+    text-align: center;
+    margin-top: 5px;
+}
+
+.paragrafo{
+    font-family: 'bangers';
+    letter-spacing: 0.5px;
+    font-size: 1rem;
+    color: azure;
+}
+
+.botao{
+    background-color: var(--laranja);
+    color: #ffffff; 
+    border-radius: 8px;
+    border: 2px solid var(--laranja);
+    padding: 12px 20px;
+    font-family: 'Black Ops One';
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    width: 100%; /* Faz o botão ocupar toda a largura interna, igual ao do João Paulo */
+}
+
+.botao:active{
+    transform: scale(0.95);
+}
+
+.botao:hover{
+    background-color: var(--brilho);
+    border-color: var(--brilho);
+    color: var(--fundo-card);
+}
+
+.paragrafo2{
+    text-align: center;
+    color: rgb(210, 210, 210); /* Texto um pouco mais claro para facilitar a leitura */
+    font-family: 'roboto', sans-serif;
+    font-size: 0.9rem;
+    line-height: 1.4;  
+}
+
+footer{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px 20px;          
+    background-color: var(--fundo-cinema);
+}
